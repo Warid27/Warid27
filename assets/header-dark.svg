@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
   <title id="t">Sinatrya Al Warid</title>
-  <desc id="d">Full-stack and game developer from Magelang, Indonesia. Web apps, browser games, Cloudflare edge, Three.js.</desc>
+  <desc id="d">Full-stack and game developer from Magelang, Indonesia. Web apps, browser games, Cloudflare edge, Three.js. Embrace a New Life.</desc>
   <rect width="1200" height="300" fill="#0D1117"/>
   <rect x="34" y="34" width="1136" height="244" fill="#FFD23F"/>
   <rect x="24" y="24" width="1136" height="244" fill="#161B22" stroke="#F0F6FC" stroke-width="4"/>
@@ -20,4 +20,5 @@
     <circle cx="132" cy="96" r="7" fill="#FFD23F"/>
     <path d="M40 58 l18 -18 l14 12 l22 -24 l18 18" />
   </g>
+  <text x="1020" y="236" text-anchor="middle" font-family="'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="18" font-weight="700" fill="#F0F6FC" textLength="214" lengthAdjust="spacingAndGlyphs">Embrace a New Life</text>
 </svg>

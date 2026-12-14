@@ -1,14 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Sinatrya Al Warid, full-stack and game developer from Magelang, Indonesia" src="assets/header-light.svg" width="100%">
+  <img alt="Sinatrya Al Warid, full-stack and game developer from Magelang, Indonesia. Embrace a New Life." src="assets/header-light.svg" width="100%">
 </picture>
 
 I build web apps and games you can play in the browser, and lately most of them run on Cloudflare's edge. Full-time developer at Reka Solusi Teknologi. Started with PHP and MySQL CRUD homework at SMK, now mostly TypeScript.
 
-<!-- TODO(Warid): add one line about what you're focused on right now, in your own words. -->
-
 **[warid.web.id](https://warid.web.id)** · portfolio and contact form
-<!-- TODO(Warid): add email or LinkedIn here if you want them public. -->
+<!-- TODO(Warid): add your LinkedIn URL here, e.g. · [LinkedIn](https://www.linkedin.com/in/...) -->
 
 ## Play something
 
